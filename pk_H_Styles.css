@@ -591,6 +591,13 @@
   box-shadow: 0 0 0 3px var(--pk-ok-soft) !important;
 }
 
+/* Milestones: ocultar los botones de la sección repetida que contiene la tabla */
+ntx-repeating-section:has(pk-milestones-table) .btn-repeating-section-new-row,
+ntx-repeating-section:has(pk-milestones-table) button[class*="delete"],
+ntx-repeating-section:has(pk-milestones-table) button[class*="remove"] {
+  display: none !important;
+}
+
 /*   9. ETIQUETAS DE CAMPO Y ASTERISCO OBLIGATORIO */
 [dir] .nx-theme-styles .nx-theme-form .nx-form-label.nx-break-word {
   color:var(--pk-ink);
