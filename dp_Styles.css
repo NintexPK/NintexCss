@@ -55,6 +55,10 @@
   --pk-z-top: 999999;
   --pk-font: "Open Sans", sans-serif;
   --pk-dropdown-max: 180px;
+
+  /* Ancho del formulario (versión ancha) */
+  --pk-form-width: 75%;    
+  --pk-form-max: 1000px; 
 }
  
 /* 2. MARCA DE AGUA (FONDO GIGANTE) */
@@ -1350,7 +1354,29 @@ andys-table-v2, andys-table-v3 {
   padding: 12px;
 }
 
-/* 18. ANIMACIONES  */
+/* 18. ANCHO DEL FORMULARIO (versión ancha) */
+
+/* Contenedores de Nintex: sin límite propio, ocupan todo el ancho */
+[dir] .nx-theme-styles :is(.nx-form-runtime, .nx-form-runtime-content, .nx-theme-page) {
+  max-width: none !important;
+  width: 100% !important;
+}
+
+/* Formulario principal: porcentaje del espacio disponible, con tope */
+[dir] .nx-theme-styles .nx-theme-form {
+  width: var(--pk-form-width) !important;
+  max-width: var(--pk-form-max) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* Formulario anidado de las secciones repetibles: ocupa toda la fila */
+[dir] .nx-theme-styles .nx-repeating-section-container .nx-theme-form {
+  width: 100% !important;
+  max-width: none !important;
+}
+
+/* 19. ANIMACIONES  */
 @keyframes pkIn {
   from {
     opacity:0;
