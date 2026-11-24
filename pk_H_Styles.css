@@ -591,22 +591,19 @@
   box-shadow: 0 0 0 3px var(--pk-ok-soft) !important;
 }
 
-/* pk-req en modo visualización: Nintex no pinta desplegable, solo el valor como texto */
+/* Estado de aprobación según el valor del campo (clase pk-val-[campo]) */
 
-/* Vacío: borde en el color principal */
-[dir] .nx-theme-styles .nx-theme-form .pk-req:not(:has(.ng-select)) :is(div, span, p).form-control:empty,
-[dir] .nx-theme-styles .nx-theme-form .pk-req:not(:has(.ng-select)) input.form-control[value=""] {
+/* Vacío: la clase queda exactamente "pk-val-" */
+[dir] .nx-theme-styles .nx-theme-form .pk-val- :is(.ng-select-container, .form-control:not(.ng-select-container *)) {
   border: 1.5px solid var(--pk-primary) !important;
   box-shadow: 0 0 0 3px var(--pk-primary-soft) !important;
 }
 
-/* Con valor: borde verde suave */
-[dir] .nx-theme-styles .nx-theme-form .pk-req:not(:has(.ng-select)) :is(div, span, p).form-control:not(:empty),
-[dir] .nx-theme-styles .nx-theme-form .pk-req:not(:has(.ng-select)) input.form-control:not([value=""]) {
+/* Con cualquier valor: pk-val-Yes, pk-val-No... */
+[dir] .nx-theme-styles .nx-theme-form [class*="pk-val-"]:not(.pk-val-) :is(.ng-select-container, .form-control:not(.ng-select-container *)) {
   border: 1.5px solid var(--pk-ok) !important;
   box-shadow: 0 0 0 3px var(--pk-ok-soft) !important;
 }
-
 /* Milestones: ocultar los botones de la sección repetida que contiene la tabla */
 ntx-repeating-section:has(pk-milestones-table) .btn-repeating-section-new-row,
 ntx-repeating-section:has(pk-milestones-table) button[class*="delete"],
