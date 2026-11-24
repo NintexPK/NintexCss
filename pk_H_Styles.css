@@ -591,19 +591,20 @@
   box-shadow: 0 0 0 3px var(--pk-ok-soft) !important;
 }
 
-/* Estado de aprobación según el valor del campo (clase pk-val-[campo]) */
+/* Estado de aprobación por regla de formulario (edición y visualización) */
 
-/* Vacío: la clase queda exactamente "pk-val-" */
-[dir] .nx-theme-styles .nx-theme-form .pk-val- :is(.ng-select-container, .form-control:not(.ng-select-container *)) {
+/* Vacío: borde en el color principal */
+[dir] .nx-theme-styles .nx-theme-form .pk-vacio :is(.ng-select-container, .form-control:not(.ng-select-container *)) {
   border: 1.5px solid var(--pk-primary) !important;
   box-shadow: 0 0 0 3px var(--pk-primary-soft) !important;
 }
 
-/* Con cualquier valor: pk-val-Yes, pk-val-No... */
-[dir] .nx-theme-styles .nx-theme-form [class*="pk-val-"]:not(.pk-val-) :is(.ng-select-container, .form-control:not(.ng-select-container *)) {
+/* Con valor: borde verde suave */
+[dir] .nx-theme-styles .nx-theme-form .pk-ok :is(.ng-select-container, .form-control:not(.ng-select-container *)) {
   border: 1.5px solid var(--pk-ok) !important;
   box-shadow: 0 0 0 3px var(--pk-ok-soft) !important;
 }
+
 /* Milestones: ocultar los botones de la sección repetida que contiene la tabla */
 ntx-repeating-section:has(pk-milestones-table) .btn-repeating-section-new-row,
 ntx-repeating-section:has(pk-milestones-table) button[class*="delete"],
