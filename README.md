@@ -21,6 +21,7 @@ Se utilizan para aplicar características muy específicas a campos determinados
 | **`pk-label-tabla`** | Modifica color, fuente y tamaño de las letras. Pensada exclusivamente para los labels que se utilizan para asemejar tablas. |
 | **`pk-notF`** | Destaca un campo como error o aviso. En **inputs** pinta fondo y borde en el color principal. En **labels** muestra un aviso con fondo suave y barra lateral, sin bloquear el envío. Normalmente se aplica mediante una **regla de formulario** (acción *CSS class*). |
 | **`pk-req`** | Destaca un **desplegable** según tenga o no valor: borde en el color principal si está vacío y en verde suave (`--pk-ok`) cuando tiene valor. Funciona solo, sin reglas, y también en modo lectura. |
+| **`pk-rs-fija`** | 
 
 ---
 

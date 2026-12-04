@@ -606,9 +606,10 @@
 }
 
 /* Milestones: ocultar los botones de la sección repetida que contiene la tabla */
-ntx-repeating-section:has(pk-milestones-table) .btn-repeating-section-new-row,
-ntx-repeating-section:has(pk-milestones-table) button[class*="delete"],
-ntx-repeating-section:has(pk-milestones-table) button[class*="remove"] {
+[dir] .nx-theme-styles .nx-theme-form .pk-rs-fija :is(
+  .btn-repeating-section-new-row,
+  .ntx-repeating-section-remove-button
+) {
   display: none !important;
 }
 
