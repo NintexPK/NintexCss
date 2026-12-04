@@ -608,7 +608,12 @@
 /* Milestones: ocultar los botones de la sección repetida que contiene la tabla */
 [dir] .nx-theme-styles .nx-theme-form .pk-rs-fija :is(
   .btn-repeating-section-new-row,
-  .ntx-repeating-section-remove-button
+  .ntx-repeating-section-remove-button,
+  [class*="new-row"],
+  [class*="add-row"],
+  [class*="addrow"],
+  [data-e2e*="add-row"],
+  button:disabled
 ) {
   display: none !important;
 }
