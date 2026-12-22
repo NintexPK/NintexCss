@@ -1378,3 +1378,105 @@ andys-table-v2, andys-table-v3 {
   animation:pkIn .5s ease-out;
 }
 
+/* 20. CABECERA Y BARRA DE PÁGINAS (Configure pages) */
+
+/* Cabecera con logo y título: marco degradado y tarjeta blanca, como .pk-header */
+[dir] .nx-theme-styles .nx-theme-form .nx-form-heading {
+  border: 12px solid transparent !important;
+  border-radius: 20px !important;
+  background:
+    linear-gradient(var(--pk-white), var(--pk-white)) padding-box,
+    var(--pk-grad-hero) border-box !important;
+  margin-bottom: 14px !important;
+}
+
+/* Quita las líneas grises internas de la cabecera */
+[dir] .nx-theme-styles .nx-theme-form .nx-form-heading * {
+  border-color: transparent !important;
+}
+
+/* Barra: misma tarjeta que los grupos */
+[dir] .nx-theme-styles .nx-theme-form ntx-multi-page div.nx-multi-page .mat-horizontal-stepper-header-container {
+  gap: 6px;
+  padding: 6px !important;
+  margin-bottom: 14px !important;
+  background: var(--pk-glass-3) !important;
+  border: none !important;
+  border-radius: var(--pk-radius-lg) !important;
+  box-shadow: var(--pk-shadow-card) !important;
+}
+
+/* Pestaña */
+[dir] .nx-theme-styles .nx-theme-form ntx-multi-page div.nx-multi-page .mat-horizontal-stepper-header-container .mat-horizontal-stepper-header {
+  height: auto !important;
+  min-height: 46px !important;
+  padding: 6px 8px !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: var(--pk-radius) !important;
+  overflow: hidden !important;
+  transition: all .15s ease;
+}
+
+/* Texto: completo, sin "..." */
+[dir] .nx-theme-styles .nx-theme-form ntx-multi-page .mat-horizontal-stepper-header .mat-step-label,
+[dir] .nx-theme-styles .nx-theme-form ntx-multi-page .mat-horizontal-stepper-header .mat-step-label * {
+  font-family: var(--pk-font) !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  text-align: center !important;
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  color: var(--pk-muted) !important;
+}
+
+/* Ratón encima: igual que el botón secundario */
+[dir] .nx-theme-styles .nx-theme-form ntx-multi-page div.nx-multi-page .mat-horizontal-stepper-header-container .mat-horizontal-stepper-header:hover {
+  background: var(--pk-primary-soft) !important;
+}
+[dir] .nx-theme-styles .nx-theme-form ntx-multi-page .mat-horizontal-stepper-header:hover .mat-step-label,
+[dir] .nx-theme-styles .nx-theme-form ntx-multi-page .mat-horizontal-stepper-header:hover .mat-step-label * {
+  color: var(--pk-primary-dark) !important;
+}
+
+/* Foco con teclado */
+[dir] .nx-theme-styles .nx-theme-form ntx-multi-page .mat-horizontal-stepper-header:focus-visible {
+  outline: 2px solid var(--pk-primary-dark) !important;
+  outline-offset: 2px;
+}
+
+/* Página activa: igual que el botón primario */
+[dir] .nx-theme-styles .nx-theme-form ntx-multi-page div.nx-multi-page .mat-horizontal-stepper-header-container .mat-horizontal-stepper-header[aria-selected="true"] {
+  background: var(--pk-grad-hero) !important;
+}
+[dir] .nx-theme-styles .nx-theme-form ntx-multi-page .mat-horizontal-stepper-header[aria-selected="true"] .mat-step-label,
+[dir] .nx-theme-styles .nx-theme-form ntx-multi-page .mat-horizontal-stepper-header[aria-selected="true"] .mat-step-label * {
+  color: var(--pk-white) !important;
+}
+
+
+/* 21. ICONOS DE INFORMACIÓN */
+
+/* Oculta el dibujo original (quedaba todo rojo, sin la "i") */
+[dir] .nx-theme-styles .nx-theme-form :is(.nx-tooltip, .nx-help-icon, ntx-tooltip, [class*="tooltip"]) svg:not(.ng-select svg, .input-group svg, .nx-upload-item svg) > * {
+  display: none !important;
+}
+
+/* Círculo corporativo con la "i" en blanco */
+[dir] .nx-theme-styles .nx-theme-form :is(.nx-tooltip, .nx-help-icon, ntx-tooltip, [class*="tooltip"]) svg:not(.ng-select svg, .input-group svg, .nx-upload-item svg) {
+  width: 16px !important;
+  height: 16px !important;
+  border-radius: 50% !important;
+  background:
+    radial-gradient(circle at 50% 27%, var(--pk-white) 0 1.2px, transparent 1.6px),
+    linear-gradient(var(--pk-white), var(--pk-white)) 50% 76% / 2px 7px no-repeat,
+    var(--pk-primary) !important;
+  cursor: help;
+}
+
+/* Página activa: siempre con el color pleno, nunca atenuada */
+[dir] .nx-theme-styles .nx-theme-form ntx-multi-page .mat-horizontal-stepper-header[aria-selected="true"],
+[dir] .nx-theme-styles .nx-theme-form ntx-multi-page .mat-horizontal-stepper-header[aria-selected="true"] * {
+  opacity: 1 !important;
+}
