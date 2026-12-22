@@ -1513,3 +1513,27 @@ andys-table-v2, andys-table-v3 {
 [dir] .nx-theme-styles .nx-theme-form ntx-multi-page .mat-horizontal-stepper-header[aria-selected="true"] * {
   opacity: 1 !important;
 }
+
+/* 22. LISTAS DESPLEGABLES: colores más suaves */
+
+/* Opción seleccionada: rosa suave y línea roja a la izquierda */
+body .ng-dropdown-panel .ng-option.ng-option-selected {
+  background: var(--pk-primary-soft) !important;
+  box-shadow: inset 3px 0 0 var(--pk-primary) !important;
+}
+
+/* Ratón encima, sin seleccionar: gris neutro */
+body .ng-dropdown-panel .ng-option.ng-option-marked:not(.ng-option-selected) {
+  background: var(--pk-disabled-bg) !important;
+}
+
+/* Ratón encima de una ya seleccionada: un punto más de rosa */
+body .ng-dropdown-panel .ng-option.ng-option-selected.ng-option-marked {
+  background: #F6DADA !important;
+}
+
+/* Texto siempre oscuro y legible */
+body .ng-dropdown-panel .ng-option,
+body .ng-dropdown-panel .ng-option :is(span, label, div) {
+  color: var(--pk-ink) !important;
+}
